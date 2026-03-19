@@ -1,0 +1,9 @@
+DirectoryAudit.exe
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.Zone.Identifier
+directory_audit_gui.py:Zone.Identifier
+Screenshot*.png
